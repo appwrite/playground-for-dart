@@ -21,10 +21,10 @@ packages:
     dependency: "direct main"
     description:
       name: dart_appwrite
-      sha256: dcc746148de3c32b2bf865beb1c12fbc1ccba0e4e8ea2f4eb2baac2cdbd4ad64
+      sha256: "3742a68da4db71e7c7736c437a1bd74c1b27efe658d51312977be27a22cf9948"
       url: "https://pub.dev"
     source: hosted
-    version: "31.1.0"
+    version: "32.0.0"
   http:
     dependency: transitive
     description:
